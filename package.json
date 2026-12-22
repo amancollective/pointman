@@ -1,0 +1,40 @@
+{
+  "name": "pointman",
+  "version": "1.0.0",
+  "description": "An AI sales development rep you run yourself. Pointman reads each prospect's website, writes a short email in your voice with Claude, and lines it up for you to approve. Approved emails go out from your own mailbox on a schedule, follow-ups stop when someone replies, and LinkedIn steps come to you as a to-do.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/pointman",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/pointman.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/pointman/issues"
+  },
+  "keywords": [
+    "sales",
+    "outbound",
+    "cold-email",
+    "sdr",
+    "ai-sdr",
+    "email-sequences",
+    "claude",
+    "anthropic",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0"
+  }
+}

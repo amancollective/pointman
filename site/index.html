@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pointman: an AI sales rep that waits for your yes</title>
+  <meta name="description" content="Pointman reads each prospect's website, writes a short email in your voice with Claude, and lines it up for you to approve. Approved emails go out from your own mailbox on a schedule, and a reply stops the follow-ups. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Pointman" width="170" height="45">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/pointman#install-it">Install</a><a href="https://github.com/amancollective/pointman">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Outbound that does the legwork. <em>You still press send.</em></h1>
+      <p>For founders and small B2B teams. Pointman reads each prospect's website, writes a short email in your voice with Claude, and lines it up for you to approve. Approved emails go out from your own mailbox on a schedule, and a reply stops the follow-ups.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/pointman#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Pointman's Today page for a made-up bookkeeping firm: 4 emails to approve and 1 LinkedIn to-do. The first is a follow-up to Lena Sorensen at Bright Hollow, in the same thread as the first email. The second, to Priya Raman at Copperline Digital, was written from her company's website, which it quotes. Each shows the signature, postal address and unsubscribe line that will be added, and buttons to approve, save, skip the step or stop.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Research</b>Reads each prospect's home page, and Claude writes from what it says, and from your offer and notes. It shows you which facts it used.</li>
+        <li><b>Sequences</b>Emails and LinkedIn steps with waits between them. Follow-ups go as replies in the same thread.</li>
+        <li><b>Your approval</b>Every email waits on the Today page. Change it, approve it, skip it or stop for that person.</li>
+        <li><b>Sending like a person</b>From your own mailbox, inside your hours, minutes apart, up to a daily limit you set.</li>
+        <li><b>Stopping</b>A reply, a bounce or an unsubscribe ends the sequence. Pointman can read your inbox to notice replies, without changing it.</li>
+        <li><b>LinkedIn by hand</b>LinkedIn steps come to you as to-dos with a link to the profile. Pointman never signs in to LinkedIn.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Built to be a good sender</h2>
+      <p>Every email carries your signature, postal address, an unsubscribe link and the one-click unsubscribe header that Gmail and Yahoo ask bulk senders for. People who unsubscribe stay off your list for good. Everything stays on your server, and your mail password and Claude key are encrypted.</p>
+<pre>docker run -d -p 8080:8080 -v pointman-data:/data \
+  -e POINTMAN_PASSWORD='choose-a-long-password' \
+  -e POINTMAN_PUBLIC_URL='https://outbound.example.com' \
+  pointman</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Pointman is made by Aman Dudeja. To get it set up with your mailbox and your first sequence, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Pointman is open source under the GNU AGPL, version 3. The demo's business, prospects and websites are made up. Claude is a trademark of Anthropic, and LinkedIn of LinkedIn Corporation; Pointman isn't made by or connected with either.</footer>
+</body>
+</html>

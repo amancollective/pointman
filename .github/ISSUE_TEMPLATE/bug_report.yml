@@ -1,0 +1,36 @@
+name: Something's broken
+description: Pointman isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Prospects and importing
+        - Sequences
+        - Research and writing
+        - Approving
+        - Sending and the schedule
+        - Replies, bounces and unsubscribes
+        - LinkedIn to-dos
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which step it was, what Pointman did and what you expected. Never paste your mail password, Claude key or prospects' details. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, Google Workspace SMTP, Postmark inbound for replies

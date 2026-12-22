@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FAFAF8">
+<title>Pointman</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up business, prospects and websites, all in this tab. Nothing here is real and no email is sent. <a href="../">About Pointman</a></div>
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Pointman" width="240" height="64">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="../logo.svg" alt="Pointman" width="168" height="45"></a>
+    <a href="#/today" data-nav="today">Today <span class="count" id="n-today" hidden></span></a>
+    <a href="#/prospects" data-nav="prospects">Prospects</a>
+    <a href="#/sequences" data-nav="sequences">Sequences</a>
+    <a href="#/sent" data-nav="sent">Sent</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <a href="#/logs" data-nav="logs">Logs</a>
+    <p class="care">Nothing is sent until you approve it. Every email has your address and an unsubscribe link, and a reply stops the follow-ups.</p>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
